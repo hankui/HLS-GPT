@@ -3,6 +3,8 @@ A generative pretrained Transformer for harmonized Landsat and Sentinel-2 reflec
   
 HLS-GPT aims to provide a ready-to-use pretrained model that reconstructs Landsat and Sentinel-2 observations for any date across the conterminous United States (CONUS) without imposing temporal shape constraints. 
 
+Note: For a more efficient implementation of the same model that produces identical outputs, please contact the authors.
+
 ## Requirements
 - **Programming Languages**: Python 3.7+
 - **Libraries**:
